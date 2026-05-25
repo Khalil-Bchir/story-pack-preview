@@ -6,8 +6,8 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "eval:captions": "tsx src/eval-captions.ts",
-    "prepare": "tsx --env-file=.env src/cli.ts",
-    "prepare:strict": "tsx --env-file=.env src/cli.ts --strict",
+    "prepare": "tsx src/cli.ts",
+    "prepare:strict": "tsx src/cli.ts --strict",
     "build:story": "tsx --env-file=.env src/cli.ts --build-story",
     "benchmark": "tsx --env-file=.env src/cli.ts --benchmark"
   },
