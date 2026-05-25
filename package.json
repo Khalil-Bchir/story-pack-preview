@@ -1,0 +1,24 @@
+{
+  "name": "story-pack-preview",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "eval:captions": "tsx src/eval-captions.ts",
+    "prepare": "tsx --env-file=.env src/cli.ts",
+    "prepare:strict": "tsx --env-file=.env src/cli.ts --strict",
+    "build:story": "tsx --env-file=.env src/cli.ts --build-story",
+    "benchmark": "tsx --env-file=.env src/cli.ts --benchmark"
+  },
+  "dependencies": {
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.17",
+    "tsx": "^4.7.1",
+    "typescript": "^5.8.3",
+    "vitest": "^4.1.7"
+  }
+}

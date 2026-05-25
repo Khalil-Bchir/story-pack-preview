@@ -1,0 +1,85 @@
+{
+  "story_id": "celtic-vs-kilmarnock-20260525024549",
+  "title": "Celtic vs Kilmarnock",
+  "source": "data/match_events.json",
+  "created_at": "2026-05-25T02:45:49.335Z",
+  "metrics": {
+    "event_count": 58,
+    "highlight_input_count": 58,
+    "highlight_page_count": 7
+  },
+  "pages": [
+    {
+      "type": "cover",
+      "headline": "Celtic vs Kilmarnock",
+      "subheadline": "Match highlights",
+      "image": "../assets/21521989.jpg"
+    },
+    {
+      "type": "highlight",
+      "minute": 92,
+      "headline": "Penalty Goal - A. Engels",
+      "caption": "Goal! Celtic 4, Kilmarnock 0. Arne Engels (Celtic) converts the penalty with a right footed shot to the bottom left corner.",
+      "image": "../assets/21522436.jpg",
+      "explanation": "goal=5 + late_bonus=1",
+      "ai_caption": "A. Engels nets a penalty in the 92nd minute, extending Celtic's lead. Celtic 4, Kilmarnock 0."
+    },
+    {
+      "type": "highlight",
+      "minute": 84,
+      "headline": "Goal - D. Maeda",
+      "caption": "Goal! Celtic 3, Kilmarnock 0. Daizen Maeda (Celtic) right footed shot from the right side of the box to the bottom right corner. Assisted by Arne Engels with a through ball.",
+      "image": "../assets/21522412.jpg",
+      "explanation": "goal=5 + late_bonus=1",
+      "ai_caption": "Daizen Maeda fires Celtic into a 3-0 lead in the 84th minute! A fantastic finish from the right side, assisted by Arne Engels."
+    },
+    {
+      "type": "highlight",
+      "minute": 91,
+      "headline": "Penalty Lost - J. Brown",
+      "caption": "Penalty conceded by James Brown (Kilmarnock) after a foul in the penalty area.",
+      "explanation": "penalty_missed=4 + late_bonus=1",
+      "ai_caption": "Heartbreak for Kilmarnock! J. Brown missed a penalty in the 91st minute after conceding a foul in the box."
+    },
+    {
+      "type": "highlight",
+      "minute": 50,
+      "headline": "Goal - K. Tierney",
+      "caption": "Goal! Celtic 2, Kilmarnock 0. Kieran Tierney (Celtic) left footed shot from outside the box to the bottom right corner. Assisted by Liam Scales.",
+      "image": "../assets/21522328.jpg",
+      "explanation": "goal=5",
+      "ai_caption": "Kieran Tierney smashed home a beauty from outside the box in the 50th minute, making it 2-0 to Celtic! What a finish!"
+    },
+    {
+      "type": "highlight",
+      "minute": 9,
+      "headline": "Goal - J. Kenny",
+      "caption": "Goal! Celtic 1, Kilmarnock 0. Johnny Kenny (Celtic) left footed shot from very close range to the bottom left corner. Assisted by Reo Hatate.",
+      "image": "../assets/21522057.jpg",
+      "explanation": "goal=5",
+      "ai_caption": "J. Kenny puts Celtic ahead in the 9th minute with a close-range finish, making it 1-0. A superb assist from Reo Hatate set up the goal."
+    },
+    {
+      "type": "highlight",
+      "minute": 86,
+      "headline": "Attempt Saved - D. Maeda",
+      "caption": "Attempt saved. Daizen Maeda (Celtic) right footed shot from outside the box is saved in the centre of the goal by Eddie Beach (Kilmarnock). Assisted by Anthony Ralston with a through ball.",
+      "image": "../assets/21522413.jpg",
+      "explanation": "shot_on_target=3 + late_bonus=1",
+      "ai_caption": "Eddie Beach with a crucial save! In the 86th minute, the Kilmarnock keeper denied D. Maeda's attempt, keeping the scoreline intact."
+    },
+    {
+      "type": "highlight",
+      "minute": 91,
+      "headline": "Penalty Won - Yang Hyun-Jun",
+      "caption": "Penalty Celtic. Yang Hyun-Jun draws a foul in the penalty area.",
+      "explanation": "chance=2 + late_bonus=1",
+      "ai_caption": "Yang Hyun-Jun was fouled in the box in the 91st minute, winning a penalty for Celtic! A crucial moment!"
+    },
+    {
+      "type": "info",
+      "headline": "Full-time",
+      "body": "End of highlights for Celtic vs Kilmarnock."
+    }
+  ]
+}
